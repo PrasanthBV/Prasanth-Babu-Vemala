@@ -181,9 +181,3 @@ I'm always open to discussing DevSecOps challenges, platform engineering pattern
 > *"The goal of automation is to make humans focus on work worth doing."*
 
 ---
-
-<div align="center">
-
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=58a6ff&style=for-the-badge)
-
-</div>
